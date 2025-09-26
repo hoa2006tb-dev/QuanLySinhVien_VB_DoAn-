@@ -1,0 +1,2 @@
+ALTER TABLE dbo.SinhVien
+ADD DiaChi NVARCHAR(200);
